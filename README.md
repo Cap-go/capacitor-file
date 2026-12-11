@@ -118,6 +118,18 @@ See Google's [Photo and Video Permissions policy](https://support.google.com/goo
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Related & complementary Capgo plugins
+
+- [`@capgo/capacitor-downloader`](https://github.com/Cap-go/capacitor-downloader) ([docs](https://capgo.app/docs/plugins/downloader/)) — Foreground & background resumable file downloads (`download`, `pause`, `resume`, `stop`, progress events). Dedicated background download manager complementing local file I/O in `capacitor-file`.
+- [`@capgo/capacitor-uploader`](https://github.com/Cap-go/capacitor-uploader) ([docs](https://capgo.app/docs/plugins/uploader/)) — Native background & multipart file uploads (`startUpload`, `uploadMultipart`). Upload counterpart to `capacitor-downloader`.
+- [`@capgo/capacitor-asset-cache`](https://github.com/Cap-go/capacitor-asset-cache) ([docs](https://capgo.app/docs/plugins/asset-cache/)) — Transparent local disk caching & DOM binding for large CDN images and videos. Higher-level automatic media cache so you don't have to wire `capacitor-downloader` + `capacitor-file` manually for CDN assets.
+- [`@capgo/capacitor-zip`](https://github.com/Cap-go/capacitor-zip) ([docs](https://capgo.app/docs/plugins/zip/)) — Zipping and unzipping archives on iOS, Android, and Web. Archive compression/extraction companion to `capacitor-file` and `capacitor-downloader`.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`requestFileSystem(...)`](#requestfilesystem)
