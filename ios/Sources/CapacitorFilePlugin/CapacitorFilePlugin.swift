@@ -3,7 +3,7 @@ import Capacitor
 
 @objc(CapacitorFilePlugin)
 public class CapacitorFilePlugin: CAPPlugin, CAPBridgedPlugin {
-    private let pluginVersion: String = "9.0.1"
+    private let pluginVersion: String = "9.0.2"
     public let identifier = "CapacitorFilePlugin"
     public let jsName = "CapacitorFile"
     public let pluginMethods: [CAPPluginMethod] = [
